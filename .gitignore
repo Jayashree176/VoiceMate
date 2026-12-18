@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+server_config/.env
+
+# Local Python/Android build state and private runtime data
+venv/
+__pycache__/
+.kotlin/
+server_config/*.log
+known_faces/
+frame.jpg
+model(01)/
+ngrok.exe
+model.tar.gz

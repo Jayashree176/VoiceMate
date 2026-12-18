@@ -1,0 +1,324 @@
+text,intent,target
+open chrome,OPEN,CHROME
+launch chrome browser,OPEN,CHROME
+start google chrome,OPEN,CHROME
+
+open youtube,OPEN,YOUTUBE
+launch youtube,OPEN,YOUTUBE
+play youtube videos,OPEN,YOUTUBE
+
+close chrome,CLOSE,CHROME
+exit chrome browser,CLOSE,CHROME
+terminate chrome,CLOSE,CHROME
+
+increase volume,INCREASE,VOLUME
+volume up,INCREASE,VOLUME
+raise the volume,INCREASE,VOLUME
+make it louder,INCREASE,VOLUME
+
+decrease volume,DECREASE,VOLUME
+volume down,DECREASE,VOLUME
+lower the volume,DECREASE,VOLUME
+reduce sound,DECREASE,VOLUME
+
+mute sound,SYSTEM,MUTE
+turn off sound,SYSTEM,MUTE
+silence the system,SYSTEM,MUTE
+
+unmute sound,SYSTEM,UNMUTE
+turn on sound,SYSTEM,UNMUTE
+
+scroll down,SCROLL,DOWN
+scroll the page down,SCROLL,DOWN
+move down the screen,SCROLL,DOWN
+
+scroll up,SCROLL,UP
+go up the page,SCROLL,UP
+scroll the page up,SCROLL,UP
+
+take screenshot,SYSTEM,SCREENSHOT
+capture screen,SYSTEM,SCREENSHOT
+take a screen capture,SYSTEM,SCREENSHOT
+
+open camera,OPEN,CAMERA
+start camera,OPEN,CAMERA
+launch webcam,OPEN,CAMERA
+
+open notepad,OPEN,NOTEPAD
+start notepad,OPEN,NOTEPAD
+
+open vscode,OPEN,VSCODE
+launch visual studio code,OPEN,VSCODE
+
+open whatsapp,OPEN,WHATSAPP
+launch whatsapp,OPEN,WHATSAPP
+
+search google for cats,SEARCH,GOOGLE
+google cats,SEARCH,GOOGLE
+search for weather,SEARCH,GOOGLE
+
+minimize window,SYSTEM,MINIMIZE
+shrink the window,SYSTEM,MINIMIZE
+
+maximize window,SYSTEM,MAXIMIZE
+expand the window,SYSTEM,MAXIMIZE
+
+lock screen,SYSTEM,LOCK
+lock my pc,SYSTEM,LOCK
+
+shutdown pc,SYSTEM,SHUTDOWN
+turn off computer,SYSTEM,SHUTDOWN
+
+restart pc,SYSTEM,RESTART
+reboot system,SYSTEM,RESTART
+open whatsapp,OPEN_WHATSAPP
+start whatsapp,OPEN_WHATSAPP
+launch whatsapp,OPEN_WHATSAPP
+open my whatsapp,OPEN_WHATSAPP
+close whatsapp,CLOSE_WHATSAPP
+exit whatsapp,CLOSE_WHATSAPP
+quit whatsapp,CLOSE_WHATSAPP
+open chrome,OPEN_CHROME
+start chrome,OPEN_CHROME
+open browser,OPEN_CHROME
+launch browser,OPEN_CHROME
+open google chrome,OPEN_CHROME
+close chrome,CLOSE_CHROME
+exit chrome,CLOSE_CHROME
+quit chrome,CLOSE_CHROME
+start music,PLAY_MUSIC
+play music,PLAY_MUSIC
+play songs,PLAY_MUSIC
+begin music,PLAY_MUSIC
+resume music,PLAY_MUSIC
+stop music,STOP_MUSIC
+pause music,STOP_MUSIC
+end music,STOP_MUSIC
+turn off music,STOP_MUSIC
+stop songs,STOP_MUSIC
+halt music,STOP_MUSIC
+minimize window,MINIMIZE_WINDOW
+minimize this window,MINIMIZE_WINDOW
+minimize screen,MINIMIZE_WINDOW
+maximize window,MAXIMIZE_WINDOW
+maximize screen,MAXIMIZE_WINDOW
+expand window,MAXIMIZE_WINDOW
+open settings,OPEN_SETTINGS
+launch settings,OPEN_SETTINGS
+start settings,OPEN_SETTINGS
+close settings,CLOSE_SETTINGS
+exit settings,CLOSE_SETTINGS
+open youtube,OPEN_YOUTUBE
+launch youtube,OPEN_YOUTUBE
+start youtube,OPEN_YOUTUBE
+close youtube,CLOSE_YOUTUBE
+exit youtube,CLOSE_YOUTUBE
+open start menu,OPEN_START_MENU
+show start menu,OPEN_START_MENU
+close start menu,CLOSE_START_MENU
+hide start menu,CLOSE_START_MENU
+search google,SEARCH_GOOGLE
+search in google,SEARCH_GOOGLE
+google search,SEARCH_GOOGLE
+search for something,SEARCH_GOOGLE
+minimize chrome,MINIMIZE_WINDOW
+maximize chrome,MAXIMIZE_WINDOW
+minimize whatsapp,MINIMIZE_WINDOW
+maximize whatsapp,MAXIMIZE_WINDOW
+increase volume,INCREASE,VOLUME
+raise volume,INCREASE,VOLUME
+make it louder,INCREASE,VOLUME
+boost the sound,INCREASE,VOLUME
+turn up the volume,INCREASE,VOLUME
+
+decrease volume,DECREASE,VOLUME
+lower volume,DECREASE,VOLUME
+reduce sound,DECREASE,VOLUME
+make it quieter,DECREASE,VOLUME
+turn down the volume,DECREASE,VOLUME
+
+mute sound,SYSTEM,MUTE
+silence audio,SYSTEM,MUTE
+turn off sound,SYSTEM,MUTE
+
+unmute sound,SYSTEM,UNMUTE
+turn on sound,SYSTEM,UNMUTE
+
+increase brightness,INCREASE,BRIGHTNESS
+make screen brighter,INCREASE,BRIGHTNESS
+raise brightness,INCREASE,BRIGHTNESS
+
+decrease brightness,DECREASE,BRIGHTNESS
+dim the screen,DECREASE,BRIGHTNESS
+lower brightness,DECREASE,BRIGHTNESS
+
+open chrome,OPEN,CHROME
+launch chrome,OPEN,CHROME
+start chrome browser,OPEN,CHROME
+open google chrome,OPEN,CHROME
+
+close chrome,CLOSE,CHROME
+exit chrome,CLOSE,CHROME
+terminate chrome,CLOSE,CHROME
+
+open youtube,OPEN,YOUTUBE
+launch youtube,OPEN,YOUTUBE
+start youtube,OPEN,YOUTUBE
+
+close youtube,CLOSE,YOUTUBE
+exit youtube,CLOSE,YOUTUBE
+
+open notepad,OPEN,NOTEPAD
+start notepad,OPEN,NOTEPAD
+
+close notepad,CLOSE,NOTEPAD
+
+open vscode,OPEN,VSCODE
+launch visual studio code,OPEN,VSCODE
+
+close vscode,CLOSE,VSCODE
+
+open file explorer,OPEN,EXPLORER
+open my files,OPEN,EXPLORER
+
+scroll down,SCROLL,DOWN
+scroll the page down,SCROLL,DOWN
+move down the screen,SCROLL,DOWN
+
+scroll up,SCROLL,UP
+scroll the page up,SCROLL,UP
+move up the screen,SCROLL,UP
+
+scroll left,SCROLL,LEFT
+scroll right,SCROLL,RIGHT
+
+take screenshot,SYSTEM,SCREENSHOT
+capture screen,SYSTEM,SCREENSHOT
+take screen capture,SYSTEM,SCREENSHOT
+
+open camera,OPEN,CAMERA
+start camera,OPEN,CAMERA
+launch webcam,OPEN,CAMERA
+
+close camera,CLOSE,CAMERA
+
+search google for weather,SEARCH,GOOGLE
+google weather,SEARCH,GOOGLE
+search for news,SEARCH,GOOGLE
+find cricket score,SEARCH,GOOGLE
+
+play music,MEDIA,PLAY
+start music,MEDIA,PLAY
+play songs,MEDIA,PLAY
+
+pause music,MEDIA,PAUSE
+stop music,MEDIA,STOP
+
+next song,MEDIA,NEXT
+skip song,MEDIA,NEXT
+
+previous song,MEDIA,PREVIOUS
+go back song,MEDIA,PREVIOUS
+
+open new tab,SYSTEM,NEW_TAB
+create new tab,SYSTEM,NEW_TAB
+
+close tab,SYSTEM,CLOSE_TAB
+close current tab,SYSTEM,CLOSE_TAB
+
+switch tab,SYSTEM,SWITCH_TAB
+go to next tab,SYSTEM,SWITCH_TAB
+
+refresh page,SYSTEM,REFRESH
+reload page,SYSTEM,REFRESH
+
+minimize window,SYSTEM,MINIMIZE
+shrink window,SYSTEM,MINIMIZE
+
+maximize window,SYSTEM,MAXIMIZE
+expand window,SYSTEM,MAXIMIZE
+
+lock screen,SYSTEM,LOCK
+lock my pc,SYSTEM,LOCK
+
+shutdown pc,SYSTEM,SHUTDOWN
+turn off computer,SYSTEM,SHUTDOWN
+
+restart pc,SYSTEM,RESTART
+reboot system,SYSTEM,RESTART
+
+sleep pc,SYSTEM,SLEEP
+put computer to sleep,SYSTEM,SLEEP
+
+open settings,OPEN,SETTINGS
+launch settings,OPEN,SETTINGS
+
+close settings,CLOSE,SETTINGS
+
+copy text,SYSTEM,COPY
+copy this,SYSTEM,COPY
+
+paste text,SYSTEM,PASTE
+paste here,SYSTEM,PASTE
+
+cut text,SYSTEM,CUT
+cut this,SYSTEM,CUT
+
+undo action,SYSTEM,UNDO
+go back action,SYSTEM,UNDO
+
+redo action,SYSTEM,REDO
+repeat action,SYSTEM,REDO
+
+select all,SYSTEM,SELECT_ALL
+highlight everything,SYSTEM,SELECT_ALL
+
+open downloads,OPEN,DOWNLOADS
+open download folder,OPEN,DOWNLOADS
+
+open desktop,OPEN,DESKTOP
+
+clear screen,SYSTEM,CLEAR
+clean screen,SYSTEM,CLEAR
+increase volume,INCREASE,VOLUME
+raise the volume,INCREASE,VOLUME
+make it louder,INCREASE,VOLUME
+boost sound,INCREASE,VOLUME
+
+decrease volume,DECREASE,VOLUME
+lower the volume,DECREASE,VOLUME
+reduce sound,DECREASE,VOLUME
+make it quieter,DECREASE,VOLUME
+
+increase brightness,INCREASE,BRIGHTNESS
+make screen brighter,INCREASE,BRIGHTNESS
+
+decrease brightness,DECREASE,BRIGHTNESS
+dim the screen,DECREASE,BRIGHTNESS
+
+open chrome,OPEN,CHROME
+launch chrome browser,OPEN,CHROME
+start chrome,OPEN,CHROME
+
+close chrome,CLOSE,CHROME
+exit chrome,CLOSE,CHROME
+
+open youtube,OPEN,YOUTUBE
+launch youtube,OPEN,YOUTUBE
+
+close youtube,CLOSE,YOUTUBE
+
+scroll down,SCROLL,DOWN
+move down the page,SCROLL,DOWN
+
+scroll up,SCROLL,UP
+go up the page,SCROLL,UP
+
+shutdown pc,SYSTEM,SHUTDOWN
+turn off computer,SYSTEM,SHUTDOWN
+
+restart pc,SYSTEM,RESTART
+reboot system,SYSTEM,RESTART
+
+lock screen,SYSTEM,LOCK
+lock my computer,SYSTEM,LOCK
